@@ -6,212 +6,410 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Layers of Grace Boutique</title>
+    <title>Layers of Grace | Dress Dreams. Wear Elegance.</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.jpeg">
+
+    <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body id="top">
 
-    <!-- HEADER SECTION -->
+    <!-- 1. HEADER AND NAVIGATION -->
+
     <header>
-
-        <!-- Boutique Logo -->
         <div class="logo">
-            <img src="images/logo.jpeg" alt="Layers of Grace Logo">
+            <img src="images/logo.jpeg" alt="Layers of Grace Boutique Logo">
         </div>
 
-        <!-- Boutique Name -->
         <div class="boutique-name">
             <h1>Layers of Grace Boutique</h1>
             <p>Dress Dreams. Wear Elegance.</p>
         </div>
-
     </header>
 
-<!-- NAVIGATION BAR -->
-<nav>
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#girls">Girls</a></li>
-        <li><a href="#women">Women</a></li>
-        <li><a href="#collections">Collections</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#girls">Girls</a></li>
+            <li><a href="#women">Women</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-<!-- HOME SECTION -->
-<section id="home" class="home">
-
-    <div class="banner">
-        <img src="images/banner.jpeg" alt="Boutique Fashion Banner">
-
-       
-    </div>
-
-</section>
-
-
-<!-- WELCOME SECTION -->
-
-<section class="welcome">
-    <h2>Welcome to Layers of Grace Boutique</h2>
-
-    <p>
-        Discover beautiful dresses for girls and women.
-        Explore our elegant collections and find your perfect style.
-    </p>
-</section>
-
-<!-- GIRLS COLLECTION -->
-
-<section id="girls" class="collection">
-
-    <h2>Girls Collection</h2>
-    <p>Beautiful outfits for little princesses</p>
-
-    <div class="dress-container">
-
-        <div class="dress-card">
-            <img src="images/girl1.jpg" alt="Girls Dress">
-            <h3>Beautiful Party Dress</h3>
-            <p>Elegant and lovely dresses</p>
+        <div class="nav-actions">
+            <span>Cart (<span id="cart-count">0</span>)</span>
+            <button id="theme-toggle" type="button">
+                Dark Mode
+            </button>
         </div>
-
-        <div class="dress-card">
-            <img src="images/girl2.jpg" alt="Girls Dress">
-            <h3>Floral Frock</h3>
-            <p>Perfect for special occasions</p>
-        </div>
-
-    </div>
-
-</section>
+    </nav>
 
 
-<!-- WOMEN'S COLLECTION -->
+    <main>
 
-<section id="women" class="collection">
+        <!-- 2. HERO SECTION -->
 
-    <h2>Women's Collection</h2>
-    <p>Elegant styles for every beautiful woman</p>
+        <section id="home" class="home">
 
-    <div class="dress-container">
+            <div class="banner">
+                <img src="images/banner.jpeg"
+                     alt="Beautiful fashion collection from Layers of Grace">
 
-        <div class="dress-card">
-            <img src="images/women.jpg" alt="Women's Dress">
-            <h3>Elegant Party Wear</h3>
-            <p>Perfect for special occasions</p>
-        </div>
+                <div class="banner-text">
+                    <h1>Layers of Grace</h1>
 
-        <div class="dress-card">
-            <img src="images/women2.jpg" alt="Women's Dress">
-            <h3>Traditional Wear</h3>
-            <p>Beautiful traditional outfits</p>
-        </div>
+                    <p id="greeting">
+                        Welcome to our boutique!
+                    </p>
 
-    </div>
+                    <h3>Dress Dreams. Wear Elegance.</h3>
 
-</section>
+                    <button type="button" id="shop-now">
+                       Shop Now
+                    </button>
+                </div>
+            </div>
 
-
-<!-- OUR COLLECTIONS -->
-
-<section id="collections" class="collection">
-
-    <h2>Explore Our Collections</h2>
-
-    <p>Find your favourite style with us</p>
-
-    <div class="dress-container">
-
-        <div class="dress-card">
-            <h3>Casual Wear</h3>
-            <p>Comfortable dresses for everyday style</p>
-            <img src="images/casual1.jpeg" alt="Casual Wear">
-            <img src="images/casual2.jpeg" alt="Casual Wear">
-        </div>
-
-        <div class="dress-card">
-            <h3>Party Wear</h3>
-            <p>Look beautiful on every special occasion</p>
-            <img src="images/party1.jpeg" alt="Party Wear">
-            <img src="images/party2.jpeg" alt="Party Wear">
-        </div>
-
-        <div class="dress-card">
-            <h3>Traditional Wear</h3>
-            <p>Graceful outfits with traditional beauty</p>
-            <img src="images/traditional1.jpeg" alt="Traditional Wear">
-            <img src="images/traditional2.jpeg" alt="Traditional Wear">
-        </div>
-
-    </div>
-
-</section>
+        </section>
 
 
+        <!-- WELCOME SECTION -->
 
-<!-- ABOUT US SECTION -->
+        <section class="welcome">
+            <h2>Welcome to Layers of Grace Boutique</h2>
 
-<section id="about" class="about">
+            <p>
+                Discover beautiful dresses for girls and women.
+                Explore our elegant collections and find your
+                perfect style with us.
+            </p>
+        </section>
 
-    <h2>About Layers of Grace</h2>
 
-    <p>
-        Welcome to Layers of Grace Boutique!
+        <!-- GIRLS COLLECTION -->
 
-        We believe every girl and woman deserves to
-        feel beautiful, confident and elegant.
+        <section id="girls" class="collection">
 
-        Our boutique offers beautiful outfits for
-        every occasion, from casual wear to party wear
-        and traditional collections.
+            <h2>Girls Collection</h2>
+            <p>Beautiful outfits for little princesses.</p>
 
-        Our aim is to bring style, comfort and elegance
-        together for everyone.
-    </p>
+            <div class="dress-container">
 
-    <h3>Dress Dreams. Wear Elegance.</h3>
+                <article class="dress-card">
+                    <img src="images/girl1.jpg" alt="Beautiful girls party dress">
+                    <h3>Beautiful Party Dress</h3>
+                    <p>Elegant and lovely dresses.</p>
+                </article>
 
-</section>
+                <article class="dress-card">
+                    <img src="images/girl2.jpg" alt="Floral frock for girls">
+                    <h3>Floral Frock</h3>
+                    <p>Perfect for special occasions.</p>
+                </article>
 
-<!-- CONTACT US SECTION -->
+            </div>
+        </section>
 
-<section id="contact" class="contact">
 
-    <h2>Contact Us</h2>
+        <!-- WOMEN COLLECTION -->
 
-    <p>We would love to hear from you!</p>
+        <section id="women" class="collection">
 
-    <div class="contact-details">
+            <h2>Women's Collection</h2>
+            <p>Elegant styles for every beautiful woman.</p>
+
+            <div class="dress-container">
+
+                <article class="dress-card">
+                    <img src="images/women.jpg" alt="Elegant women's party wear">
+                    <h3>Elegant Party Wear</h3>
+                    <p>Perfect for special occasions.</p>
+                </article>
+
+                <article class="dress-card">
+                    <img src="images/women2.jpg" alt="Traditional women's outfit">
+                    <h3>Traditional Wear</h3>
+                    <p>Beautiful traditional outfits.</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- OUR COLLECTIONS -->
+
+        <section id="collections" class="collection">
+
+            <h2>Explore Our Collections</h2>
+            <p>Find your favourite style with us.</p>
+
+            <div class="dress-container">
+
+                <article class="dress-card">
+                    <h3>Casual Wear</h3>
+                    <p>Comfortable everyday dresses.</p>
+                    <img src="images/casual1.jpeg" alt="Casual dress collection">
+                    <img src="images/casual2.jpeg" alt="Another casual dress">
+                </article>
+
+                <article class="dress-card">
+                    <h3>Party Wear</h3>
+                    <p>Look beautiful on every occasion.</p>
+                    <img src="images/party1.jpeg" alt="Party wear dress">
+                    <img src="images/party2.jpeg" alt="Another party wear dress">
+                </article>
+
+                <article class="dress-card">
+                    <h3>Traditional Wear</h3>
+                    <p>Graceful traditional outfits.</p>
+                    <img src="images/traditional1.jpeg" alt="Traditional dress">
+                    <img src="images/traditional2.jpeg" alt="Another traditional dress">
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- 3. ABOUT US -->
+
+        <section id="about" class="about">
+
+            <h2>About Layers of Grace</h2>
+
+            <p>
+                Welcome to Layers of Grace Boutique!
+                We believe every girl and woman deserves to feel
+                beautiful, confident and elegant. Our boutique offers
+                beautiful outfits for every occasion, from casual wear
+                to party wear and traditional collections.
+            </p>
+
+            <h3>Why Choose Us?</h3>
+
+            <ul>
+                <li>Beautiful and elegant dress collections.</li>
+                <li>Comfortable outfits for every occasion.</li>
+                <li>Affordable prices for everyone.</li>
+                <li>Friendly customer service.</li>
+            </ul>
+
+            <h3>How It Works</h3>
+
+            <ol>
+                <li>Choose your favourite dress.</li>
+                <li>Place your order through our contact form.</li>
+                <li>Receive your beautiful dress through delivery.</li>
+            </ol>
+
+            <h3>Dress Dreams. Wear Elegance.</h3>
+
+        </section>
+
+
+        <!-- 4. PRODUCTS GENERATED USING JAVASCRIPT -->
+
+        <section id="products" class="collection">
+
+            <h2>Our Products</h2>
+            <p>Choose your favourite outfits.</p>
+
+            <div id="product-list" class="product-grid">
+                <!-- JavaScript generates six product cards here -->
+            </div>
+
+            <p id="cart-message" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- 5. PRICING TABLE -->
+
+        <section id="pricing" class="pricing">
+
+            <h2>Our Price List</h2>
+
+            <table>
+                <caption>Layers of Grace Dress Price List</caption>
+
+                <thead>
+                    <tr>
+                        <th>Dress Type</th>
+                        <th>Size</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Casual Wear</td>
+                        <td>S - XL</td>
+                        <td>₹599</td>
+                    </tr>
+
+                    <tr>
+                        <td>Party Wear</td>
+                        <td>S - XL</td>
+                        <td>₹999</td>
+                    </tr>
+
+                    <tr>
+                        <td>Traditional Wear</td>
+                        <td>S - XL</td>
+                        <td>₹1299</td>
+                    </tr>
+
+                    <tr>
+                        <td>Girls Frock</td>
+                        <td>2 - 10 Years</td>
+                        <td>₹499</td>
+                    </tr>
+
+                    <tr>
+                        <td>Designer Wear</td>
+                        <td>S - XL</td>
+                        <td>₹1499</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+
+        <!-- 6. FIND US -->
+
+        <section id="find-us" class="find-us">
+
+            <h2>Find Us</h2>
+
+            <p>Visit Layers of Grace Boutique in Vijayawada.</p>
+
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=80.60%2C16.48%2C80.68%2C16.55&layer=mapnik"
+                title="Map showing Vijayawada location"
+                width="100%"
+                height="300"
+                loading="lazy">
+            </iframe>
+
+        </section>
+
+
+        <!-- 7. CONTACT AND ORDER ENQUIRY -->
+
+        <section id="contact" class="contact">
+
+            <h2>Contact / Order Enquiry</h2>
+
+            <p>We would love to hear from you!</p>
+
+            <div class="contact-details">
+
+                <h3>Layers of Grace Boutique</h3>
+
+                <p>Phone: 7731388990</p>
+
+                <p>Address: Vijayawada, Near Railway Station</p>
+
+                <p>
+                    Email:
+                    <a href="mailto:spandanas@123.gmail.com">
+                        spandanas@123.gmail.com
+                    </a>
+                </p>
+
+                <a href="https://wa.me/917731388990"
+                   target="_blank"
+                   rel="noopener">
+                    Chat With Us on WhatsApp
+                </a>
+
+            </div>
+
+
+            <!-- ENQUIRY FORM -->
+
+            <form id="enquiry-form">
+
+                <div>
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name"
+                           name="name" required>
+                </div>
+
+                <div>
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email"
+                           name="email" required>
+                </div>
+
+                <div>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message"
+                              rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Submit Enquiry</button>
+
+                <p id="form-error" aria-live="polite"></p>
+
+            </form>
+
+
+            <!-- SOCIAL MEDIA LINKS -->
+
+            <div class="social-links">
+
+                <h3>Follow Us</h3>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank" rel="noopener">
+                    Instagram
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/"
+                   target="_blank" rel="noopener">
+                    GitHub
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 8. FOOTER -->
+
+    <footer class="footer">
 
         <h3>Layers of Grace Boutique</h3>
 
-        <p>Phone: 7731388990</p>
+        <p>Dress Dreams. Wear Elegance.</p>
 
-        <p>Email: spandanas@123.gmail.com</p>
+        <p>
+            © <span id="current-year"></span>
+            Layers of Grace Boutique. All Rights Reserved.
+        </p>
 
-        <p>Address: Vijayawada, Near Railway Station</p>
+        <a href="#top">Back to Top</a>
 
-        <a href="https://wa.me/917731388990"
-           target="_blank">
-           Chat With Us on WhatsApp
-        </a>
-
-    </div>
-
-</section>
-<!-- FOOTER SECTION -->
-<footer class="footer">
-    <h3>Layers of Grace Boutique</h3>
-    <p>Dress Dreams. Wear Elegance.</p>
-    <p>© 2026 Layers of Grace Boutique. All Rights Reserved.</p>
-</footer>
+    </footer>
 
 
-    <script src="script.js"></script>
+    <!-- BACK TO TOP BUTTON -->
+
+    <button id="back-to-top" type="button">
+        ↑ Back to Top
+    </button>
 
 </body>
 </html>

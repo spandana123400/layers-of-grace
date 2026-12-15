@@ -1,0 +1,624 @@
+
+/* 1. CSS VARIABLES */
+
+:root {
+    --primary: #7b2448;
+    --accent: #e8a1b5;
+    --background: #fff7f5;
+    --text: #444444;
+    --card: #ffffff;
+    --header: #fce4ec;
+    --section: #fff0f3;
+    --shadow: #dddddd;
+}
+
+/* 2. GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+/* 3. DARK THEME */
+
+body.dark {
+    --primary: #f3a9c4;
+    --accent: #d47b9c;
+    --background: #201821;
+    --text: #f5eaf0;
+    --card: #352735;
+    --header: #392634;
+    --section: #302330;
+    --shadow: #171117;
+}
+
+/* 4. HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--header);
+    gap: 20px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.boutique-name h1 {
+    color: var(--primary);
+    font-size: 30px;
+}
+
+.boutique-name p {
+    color: var(--primary);
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* 5. NAVIGATION BAR - FLEXBOX */
+
+nav {
+    background-color: var(--primary);
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd6e3;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+#theme-toggle {
+    background-color: white;
+    color: var(--primary);
+    padding: 9px 15px;
+    border-radius: 20px;
+}
+
+/* 6. HERO SECTION */
+
+.home {
+    width: 100%;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: #7b2448;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.banner-text h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.banner-text p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.banner-text h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.banner-text button {
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+/* 7. WELCOME SECTION */
+
+.welcome {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--section);
+}
+
+.welcome p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* 8. COLLECTION SECTION */
+
+.collection {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--background);
+}
+
+.collection p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.dress-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* PRODUCT AND DRESS CARDS */
+
+.dress-card {
+    background-color: var(--card);
+    color: var(--text);
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px var(--shadow);
+    transition: 0.3s;
+}
+
+.dress-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px var(--shadow);
+}
+
+.dress-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.dress-card h3 {
+    color: var(--primary);
+    margin: 12px 0;
+}
+
+#collections .dress-card {
+    border: 1px solid var(--accent);
+}
+
+/* 9. PRODUCTS - CSS GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.product-card {
+    background-color: var(--card);
+    color: var(--text);
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px var(--shadow);
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    color: var(--primary);
+    margin: 12px 0;
+}
+
+.product-card button {
+    background-color: var(--primary);
+    color: white;
+    padding: 11px 20px;
+    border-radius: 20px;
+    margin-top: 12px;
+}
+
+.product-card button:hover,
+.banner-text button:hover {
+    background-color: #a33c68;
+    transform: scale(1.05);
+}
+
+#cart-message {
+    font-weight: bold;
+    color: var(--primary);
+    margin-top: 15px;
+}
+
+/* 10. ABOUT SECTION */
+
+.about {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: var(--header);
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h3 {
+    color: var(--primary);
+    margin-top: 25px;
+}
+
+.about ul,
+.about ol {
+    display: inline-block;
+    text-align: left;
+    margin: 20px auto;
+    line-height: 2;
+}
+
+/* 11. PRICING TABLE */
+
+.pricing {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--section);
+}
+
+table {
+    width: 85%;
+    max-width: 800px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: var(--card);
+    color: var(--text);
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    color: var(--primary);
+}
+
+th, td {
+    border: 1px solid var(--accent);
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* 12. FIND US */
+
+.find-us {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--background);
+}
+
+.find-us iframe {
+    max-width: 850px;
+    margin-top: 25px;
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+}
+
+/* 13. CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--section);
+}
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details h3 {
+    color: var(--primary);
+}
+
+.contact-details p {
+    margin: 15px;
+}
+
+.contact a {
+    color: var(--primary);
+}
+
+.contact-details a {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+/* ENQUIRY FORM */
+
+#enquiry-form {
+    max-width: 500px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px var(--shadow);
+    text-align: left;
+}
+
+#enquiry-form div {
+    margin-bottom: 18px;
+}
+
+#enquiry-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+#enquiry-form input,
+#enquiry-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+#enquiry-form button {
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+}
+
+#form-error {
+    color: #e53935;
+    margin-top: 15px;
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+    margin-top: 25px;
+}
+
+.social-links h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    margin: 10px;
+}
+
+/* 14. FOOTER */
+
+.footer {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.footer a {
+    color: white;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* 15. BACK TO TOP BUTTON */
+
+#back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 25px;
+    z-index: 100;
+}
+
+/* 16. HOVER EFFECTS */
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* 17. RESPONSIVE DESIGN - MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .boutique-name h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 15px 8px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .nav-actions {
+        justify-content: center;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .banner-text {
+        left: 5%;
+        right: 5%;
+        padding: 15px;
+    }
+
+    .banner-text h1 {
+        font-size: 25px;
+    }
+
+    .banner-text p {
+        font-size: 16px;
+    }
+
+    .banner-text h3 {
+        font-size: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-card {
+        padding: 10px;
+    }
+
+    .product-card img {
+        height: 180px;
+    }
+
+    .dress-container {
+        gap: 15px;
+    }
+
+    .dress-card {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+
+    #enquiry-form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .about {
+        padding: 40px 15px;
+    }
+}
