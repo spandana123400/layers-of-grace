@@ -622,3 +622,41 @@ button:hover {
         padding: 40px 15px;
     }
 }
+
+/* Lab 2 - Background Music Section */
+
+#boutique-audio {
+    background-color: #fff0f4;
+    padding: 35px 20px;
+    margin: 30px auto;
+    text-align: center;
+    border-radius: 15px;
+    max-width: 900px;
+}
+
+#boutique-audio h2 {
+    color: #7b2448;
+    margin-bottom: 20px;
+}
+
+#boutique-audio audio {
+    display: block;
+    width: 100%;
+    margin: 15px auto;
+}
+
+#boutique-audio button {
+    background-color: #7b2448;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    margin: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#boutique-audio button:hover {
+    background-color: #e8a1b5;
+    color: #4a1730;
+}
+

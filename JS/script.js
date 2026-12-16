@@ -284,3 +284,14 @@ externalLinks.forEach(function (link) {
     });
 
 });
+// Background Music Controls
+
+let music = document.getElementById("background-music");
+
+document.getElementById("music-on").addEventListener("click", function() {
+    music.play();
+});
+
+document.getElementById("music-off").addEventListener("click", function() {
+    music.pause();
+});
